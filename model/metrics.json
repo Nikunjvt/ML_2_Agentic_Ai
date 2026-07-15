@@ -1,0 +1,98 @@
+{
+  "model_version": "churn-logreg-v1",
+  "dataset_rows": 4000,
+  "train_rows": 3200,
+  "test_rows": 800,
+  "churn_rate": 0.4605,
+  "accuracy": 0.7212,
+  "precision": 0.6913,
+  "recall": 0.712,
+  "roc_auc": 0.8029,
+  "confusion_matrix": [
+    [
+      315,
+      117
+    ],
+    [
+      106,
+      262
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.7482185273159145,
+      "recall": 0.7291666666666666,
+      "f1-score": 0.738569753810082,
+      "support": 432.0
+    },
+    "1": {
+      "precision": 0.6912928759894459,
+      "recall": 0.7119565217391305,
+      "f1-score": 0.7014725568942436,
+      "support": 368.0
+    },
+    "accuracy": 0.72125,
+    "macro avg": {
+      "precision": 0.7197557016526802,
+      "recall": 0.7205615942028986,
+      "f1-score": 0.7200211553521628,
+      "support": 800.0
+    },
+    "weighted avg": {
+      "precision": 0.722032727705739,
+      "recall": 0.72125,
+      "f1-score": 0.7215050432287964,
+      "support": 800.0
+    }
+  },
+  "top_model_coefficients": [
+    {
+      "feature": "contract_type_Month-to-month",
+      "coefficient": 0.8731
+    },
+    {
+      "feature": "contract_type_Two year",
+      "coefficient": -0.7989
+    },
+    {
+      "feature": "tenure_months",
+      "coefficient": -0.5576
+    },
+    {
+      "feature": "monthly_charges",
+      "coefficient": 0.5258
+    },
+    {
+      "feature": "usage_change_pct",
+      "coefficient": -0.5123
+    },
+    {
+      "feature": "payment_method_Electronic check",
+      "coefficient": 0.4402
+    },
+    {
+      "feature": "support_calls_90d",
+      "coefficient": 0.4283
+    },
+    {
+      "feature": "payment_method_Credit card",
+      "coefficient": -0.3988
+    },
+    {
+      "feature": "internet_service_Fiber optic",
+      "coefficient": 0.349
+    },
+    {
+      "feature": "internet_service_DSL",
+      "coefficient": -0.2902
+    },
+    {
+      "feature": "contract_type_One year",
+      "coefficient": -0.252
+    },
+    {
+      "feature": "late_payments_12m",
+      "coefficient": 0.2432
+    }
+  ]
+}

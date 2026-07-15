@@ -1,0 +1,100 @@
+{
+  "modelVersion": "churn-logreg-v1",
+  "numericColumns": [
+    "tenure_months",
+    "monthly_charges",
+    "support_calls_90d",
+    "late_payments_12m",
+    "usage_change_pct"
+  ],
+  "numericMeans": [
+    36.4434375,
+    71.44525,
+    1.4203125,
+    0.8859375,
+    -4.32890625
+  ],
+  "numericScales": [
+    20.770710765007387,
+    28.062717131676685,
+    1.1902835386342827,
+    0.9376445201107667,
+    21.28590111561432
+  ],
+  "categoricalColumns": [
+    "contract_type",
+    "payment_method",
+    "internet_service",
+    "paperless_billing",
+    "senior_citizen"
+  ],
+  "categoricalValues": [
+    [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    [
+      "Bank transfer",
+      "Credit card",
+      "Electronic check",
+      "Mailed check"
+    ],
+    [
+      "DSL",
+      "Fiber optic",
+      null
+    ],
+    [
+      false,
+      true
+    ],
+    [
+      false,
+      true
+    ]
+  ],
+  "featureNames": [
+    "numeric__tenure_months",
+    "numeric__monthly_charges",
+    "numeric__support_calls_90d",
+    "numeric__late_payments_12m",
+    "numeric__usage_change_pct",
+    "categorical__contract_type_Month-to-month",
+    "categorical__contract_type_One year",
+    "categorical__contract_type_Two year",
+    "categorical__payment_method_Bank transfer",
+    "categorical__payment_method_Credit card",
+    "categorical__payment_method_Electronic check",
+    "categorical__payment_method_Mailed check",
+    "categorical__internet_service_DSL",
+    "categorical__internet_service_Fiber optic",
+    "categorical__internet_service_nan",
+    "categorical__paperless_billing_False",
+    "categorical__paperless_billing_True",
+    "categorical__senior_citizen_False",
+    "categorical__senior_citizen_True"
+  ],
+  "coefficients": [
+    -0.5576071166314486,
+    0.5258077818491288,
+    0.42834477790077236,
+    0.24319403611012066,
+    -0.5122811625598133,
+    0.8730818550094701,
+    -0.2520257559507669,
+    -0.7989298617160551,
+    -0.042810074570298895,
+    -0.3988225692385926,
+    0.44022796875424985,
+    -0.17646908760271,
+    -0.2902287029451606,
+    0.34899260501424867,
+    -0.23663766472644,
+    -0.050146226211850733,
+    -0.12772753644549953,
+    -0.1206866311953776,
+    -0.057187131461973496
+  ],
+  "intercept": -0.1851023058412584
+}

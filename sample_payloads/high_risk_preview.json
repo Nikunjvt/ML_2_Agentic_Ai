@@ -1,0 +1,16 @@
+{
+  "allow_email_send": false,
+  "customer_id": "CUST-DEMO-001",
+  "customer_name": "Nikunj Tahilramani",
+  "customer_email": "YOUR-OWN-EMAIL@example.com",
+  "tenure_months": 2,
+  "monthly_charges": 119.0,
+  "support_calls_90d": 7,
+  "late_payments_12m": 4,
+  "usage_change_pct": -55.0,
+  "contract_type": "Month-to-month",
+  "payment_method": "Electronic check",
+  "internet_service": "Fiber optic",
+  "paperless_billing": true,
+  "senior_citizen": false
+}

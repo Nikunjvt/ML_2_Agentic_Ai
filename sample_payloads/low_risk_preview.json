@@ -1,0 +1,16 @@
+{
+  "allow_email_send": false,
+  "customer_id": "CUST-DEMO-002",
+  "customer_name": "Meera Iyer",
+  "customer_email": "YOUR-OWN-EMAIL@example.com",
+  "tenure_months": 68,
+  "monthly_charges": 42.0,
+  "support_calls_90d": 0,
+  "late_payments_12m": 0,
+  "usage_change_pct": 18.0,
+  "contract_type": "Two year",
+  "payment_method": "Bank transfer",
+  "internet_service": "DSL",
+  "paperless_billing": true,
+  "senior_citizen": false
+}
